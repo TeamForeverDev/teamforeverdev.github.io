@@ -369,7 +369,7 @@ function projectPopup(projectid , projectimage) {
         projectAuthor.innerText = "By Team Ultrafix";
         projectPromo.src = "Resources/Home/ThirdParty/Thumbnails/Ultrafix.png";
         projectDesc.innerText = "Sonic Origins Ultrafix is a mod that changes, fixes and adds to various parts of the collection (including its games, the collection menus, and all the other side modes) to bring you the ultimate Origins experience!";
-        whoEnvolved.innerText = "Both Cosmic Eterntiy and AlyStyle lead both teams, as well as both teams having contributed to each other's projects in the past!";
+        whoEnvolved.innerText = "Led by AlyStyle, as well as both teams having contributed to each other's projects in the past!";
         projectSiteLink.href = "https://gamebanana.com/mods/452036";
         projectSiteLink.innerText = "Download";
         projectSocialLink.href = "https://bsky.app/profile/teamultrafix.bsky.social";
@@ -389,7 +389,7 @@ function projectPopup(projectid , projectimage) {
         projectAuthor.innerText = "by Team Galore";
         projectPromo.src = "Resources/Home/ThirdParty/Thumbnails/AmyGalore.png";
         projectDesc.innerText = "Sonic 3 AIR's most customizable version of Amy Rose, brought to the scene by Team Galore! Many sprite styles, many movesets, and so much more packed into a single mod!";
-        whoEnvolved.innerText = "Some members of Team Forever have contributed to this mod, including AlyStyle, LittlePlanetCD, KiaraGale, and nabbup, and we are also personally big fans of the team's work!";
+        whoEnvolved.innerText = "Some members of Team Forever have contributed to this mod, including AlyStyle, KiaraGale, and nabbup, and we are also personally big fans of the team's work!";
         projectSiteLink.href = "https://shc.zone/entries/contest2026/1427";
         projectSiteLink.innerText = "Download";
         projectSocialLink.href = "https://discord.gg/4SCaUQx5cS";
@@ -399,7 +399,7 @@ function projectPopup(projectid , projectimage) {
         projectAuthor.innerText = "by Team Galore";
         projectPromo.src = "Resources/Home/ThirdParty/Thumbnails/MetalMadness.png";
         projectDesc.innerText = "Team Galore's Metal Sonic brings him to limelight! Customize his paintjob and abilities to make the most out of his Angel Island simulation.";
-        whoEnvolved.innerText = "Some members of Team Forever have contributed to this mod, including AlyStyle, LittlePlanetCD, KiaraGale, and nabbup, and we are also personally big fans of the team's work!";
+        whoEnvolved.innerText = "Some members of Team Forever have contributed to this mod, including AlyStyle, KiaraGale, and nabbup, and we are also personally big fans of the team's work!";
         projectSiteLink.href = "https://shc.zone/entries/contest2026/1541";
         projectSiteLink.innerText = "Download";
         projectSocialLink.href = "https://discord.gg/4SCaUQx5cS";
@@ -409,7 +409,7 @@ function projectPopup(projectid , projectimage) {
         projectAuthor.innerText = "by Team Galore";
         projectPromo.src = "Resources/Home/ThirdParty/Thumbnails/DuoMania.png";
         projectDesc.innerText = "Mighty and Ray come back to Angel Island after their time in Sonic Mania Plus to have fun! Team Galore's take on the duo brings customizable movesets inspired by different fangames and non-Sonic games for Mighty and Ray!";
-        whoEnvolved.innerText = "Some members of Team Forever have contributed to this mod, including AlyStyle, LittlePlanetCD, KiaraGale, and nabbup, and we are also personally big fans of the team's work!";
+        whoEnvolved.innerText = "Some members of Team Forever have contributed to this mod, including AlyStyle, KiaraGale, and nabbup, and we are also personally big fans of the team's work!";
         projectSiteLink.href = "https://discord.gg/4SCaUQx5cS";
         projectSiteLink.innerText = "Discord";
         projectSocialLink.href = "BLANK";
@@ -419,7 +419,7 @@ function projectPopup(projectid , projectimage) {
         projectAuthor.innerText = "by Team Galore";
         projectPromo.src = "Resources/Home/ThirdParty/Thumbnails/MarioMayhem.png";
         projectDesc.innerText = "Team Galore bring Mario and Luigi to Angel Island with gameplay as close to real Mario as it can get! Traverse through the original environments with all-new gameplay and mechanics pulled from the Mario series, using existing mechanics with the plumbers' arsenal to work your way around the game!";
-        whoEnvolved.innerText = "Some members of Team Forever have contributed to this mod, including AlyStyle, LittlePlanetCD, KiaraGale, and nabbup, and we are also personally big fans of the team's work!";
+        whoEnvolved.innerText = "Some members of Team Forever have contributed to this mod, including AlyStyle, KiaraGale, and nabbup, and we are also personally big fans of the team's work!";
         projectSiteLink.href = "";
         projectSiteLink.innerText = "COMING SOON";
         projectSocialLink.href = "https://discord.gg/4SCaUQx5cS";
