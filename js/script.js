@@ -889,20 +889,6 @@ window.addEventListener("load", () => {
     }, 50);
 });
 
-function versionNumber() {
-    const ver = document.getElementById('versionNumber');
-    if (ver){
-        const year = '2026';
-        const month = '11';
-        const day = '23';
-        const time = '0122p';
-
-        const version = `0.1.${year}${month}${day}.${time}`;
-        ver.innerText = version;
-    }
-}
-document.addEventListener("DOMContentLoaded", versionNumber);
-
 document.addEventListener("click", (event) => {
     if (!(event.target instanceof Element)) return;
 
@@ -913,3 +899,17 @@ document.addEventListener("click", (event) => {
     void button.offsetWidth;
     button.classList.add("is-pressing");
 }, true);
+
+function versionNumber() {
+    const ver = document.getElementById('versionNumber');
+    if (ver){
+        const year = '2026';
+        const month = '12';
+        const day = '01';
+        const time = '0456p';
+
+        const version = `0.1.${year}${month}${day}.${time}`;
+        ver.innerText = version;
+    }
+}
+document.addEventListener("DOMContentLoaded", versionNumber);
